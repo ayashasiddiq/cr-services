@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,95 @@
     <title>C&R Services LLC | Cleaning & Removal Services</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Before and After Gallery */
+        .project-gallery {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .project-group {
+            margin-bottom: 50px;
+        }
+
+        .project-title {
+            text-align: center;
+            color: white;
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
+
+        .project-comparison {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .project-photo {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .project-photo img {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-label {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            padding: 10px 20px;
+            border-radius: 5px;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .before-label {
+            background-color: #333333;
+        }
+
+        .after-label {
+            background-color: #287a45;
+        }
+
+        @media (max-width: 600px) {
+            .project-gallery {
+                padding: 10px;
+            }
+
+            .project-comparison {
+                gap: 10px;
+            }
+
+            .project-title {
+                font-size: 20px;
+            }
+
+            .photo-label {
+                top: 8px;
+                left: 8px;
+                padding: 6px 10px;
+                font-size: 11px;
+            }
+
+            .project-photo {
+                border-radius: 8px;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
@@ -280,32 +370,90 @@
             <h2>Before & After</h2>
 
             <p>
+                Real projects. Real results.
                 See the difference our work can make.
             </p>
 
         </div>
 
 
-        <div class="before-after-grid">
+        <div class="project-gallery">
 
-            <div class="photo-placeholder">
-                <span>BEFORE</span>
-                <p>Add project photo</p>
+            <!-- Room Cleaning Project -->
+            <div class="project-group">
+
+                <h3 class="project-title">
+                    Room Cleaning & Organization
+                </h3>
+
+                <div class="project-comparison">
+
+                    <div class="project-photo">
+
+                        <img src="room%20before.jpeg"
+                             alt="Cluttered room before cleaning and organization"
+                             loading="lazy">
+
+                        <span class="photo-label before-label">
+                            BEFORE
+                        </span>
+
+                    </div>
+
+
+                    <div class="project-photo">
+
+                        <img src="room%20afte4r.jpeg"
+                             alt="Room after cleaning and organization"
+                             loading="lazy">
+
+                        <span class="photo-label after-label">
+                            AFTER
+                        </span>
+
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="photo-placeholder">
-                <span>AFTER</span>
-                <p>Add project photo</p>
-            </div>
 
-            <div class="photo-placeholder">
-                <span>BEFORE</span>
-                <p>Add project photo</p>
-            </div>
+            <!-- Refrigerator Cleaning Project -->
+            <div class="project-group">
 
-            <div class="photo-placeholder">
-                <span>AFTER</span>
-                <p>Add project photo</p>
+                <h3 class="project-title">
+                    Refrigerator Deep Cleaning
+                </h3>
+
+                <div class="project-comparison">
+
+                    <div class="project-photo">
+
+                        <img src="fridge%20before.jpg"
+                             alt="Refrigerator before deep cleaning"
+                             loading="lazy">
+
+                        <span class="photo-label before-label">
+                            BEFORE
+                        </span>
+
+                    </div>
+
+
+                    <div class="project-photo">
+
+                        <img src="fridge%20after.jpeg"
+                             alt="Refrigerator after deep cleaning"
+                             loading="lazy">
+
+                        <span class="photo-label after-label">
+                            AFTER
+                        </span>
+
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
